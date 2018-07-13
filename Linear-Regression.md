@@ -18,7 +18,7 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 * `ln(y) =  beta_0 + beta_1*ln(x) + e`:  For every one percent increase in `x`, `y` increases by `beta_1` percent. 
 
 #### References:
-1. [StackExchange: How to interpret regression equations with logarithms, based on log difference being approximate to percentage change?] (https://stats.stackexchange.com/questions/199256/how-to-interpret-regression-equations-with-logarithms-based-on-log-difference-b?rq=1)
+1. [StackExchange: How to interpret regression equations with logarithms, based on log difference being approximate to percentage change?](https://stats.stackexchange.com/questions/199256/how-to-interpret-regression-equations-with-logarithms-based-on-log-difference-b?rq=1)
 
 2. [StackExchange: Interpreting percentage units regression](https://stats.stackexchange.com/questions/16747/interpreting-percentage-units-regression)
 
