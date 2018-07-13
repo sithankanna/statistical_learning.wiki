@@ -13,3 +13,15 @@ Confidence intervals are sample specific. For every sample dataset, you obtain a
 
 Common misuse:
 Once a confidence interval from a sample is obtained, it's sometimes said that the there's a 95% chance that the true parameter lies within that single confidence interval. 
+Which of the following are true statements? Select all that apply:
+
+What can be said about the confidence interval 
+A 95% confidence interval is a random interval that contains the true parameter 95% of the time
+The true parameter (unknown to me) is 0.5. If I sample data and construct a 95% confidence interval, the interval will contain 0.5 95% of the time.
+
+What cannot be said about the confidence interval
+* I perform a linear regression and get a 95% confidence interval from 0.4 to 0.5. There is a 95% probability that the true parameter is between 0.4 and 0.5.
+* The true parameter is a random value that has 95% chance of falling in the 95% confidence interval
+
+Confidence interval is a frequentist measure and does treats the true parameter as deterministic 
+
