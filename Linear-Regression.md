@@ -14,10 +14,15 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 
 ### Coefficients & Transformations
 * `y = beta_0 + beta_1*x + e` : For every one unit increase in `x`, `y` increases by `beta_1` units. 
-* `ln(y) =  beta_0 + beta_1*x + e`: For every one unit increase in `x`, `y` increases by `beta_1`%. 
+* `ln(y) =  beta_0 + beta_1*x + e`: For every one unit increase in `x`, `y` increases by `beta_1` percent. 
+* `ln(y) =  beta_0 + beta_1*ln(x) + e`:  For every one percent increase in `x`, `y` increases by `beta_1` percent. 
 
+#### References:
+1. [StackExchange: How to interpret regression equations with logarithms, based on log difference being approximate to percentage change?] (https://stats.stackexchange.com/questions/199256/how-to-interpret-regression-equations-with-logarithms-based-on-log-difference-b?rq=1)
 
-*First difference of log is approximately a percentage change* (http://people.duke.edu/~rnau/411log.htm)
+2. [StackExchange: Interpreting percentage units regression](https://stats.stackexchange.com/questions/16747/interpreting-percentage-units-regression)
+
+3. [First difference of log is approximately a percentage change] (http://people.duke.edu/~rnau/411log.htm)
 ### Questions 
 
 1. Is R^2 = correlation coefficient between X and Y for multivariate X?
