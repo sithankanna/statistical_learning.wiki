@@ -10,12 +10,13 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 ### t-statistic 
  
 ## Interpretations 
-1. In a linear regression with several variables, a variable has a positive regression coefficient does not automatically mean that its correlation with the response is positive. Positive correlation only means that the univariate regression has a positive correlation. 
-
 ### Coefficients & Transformations
-* `y = beta_0 + beta_1*x + e` : For every one unit increase in `x`, `y` increases by `beta_1` units. 
-* `ln(y) =  beta_0 + beta_1*x + e`: For every one unit increase in `x`, `y` increases by `beta_1` percent. 
-* `ln(y) =  beta_0 + beta_1*ln(x) + e`:  For every one percent increase in `x`, `y` increases by `beta_1` percent. 
+1. `y = beta_0 + beta_1*x + e` : For every one unit increase in `x`, `y` increases by `beta_1` units. 
+2. `ln(y) =  beta_0 + beta_1*x + e`: For every one unit increase in `x`, `y` increases by `beta_1` percent. 
+3.  `ln(y) =  beta_0 + beta_1*ln(x) + e`:  For every one percent increase in `x`, `y` increases by `beta_1` percent. 
+
+In a linear regression with several variables, a variable has a positive regression coefficient does not automatically mean that its correlation with the response is positive. Positive correlation only means that the univariate regression has a positive correlation. So, the interpretations of 1. - 3. only apply if the multiple x variables are independent. 
+
 
 #### References:
 1. [StackExchange: How to interpret regression equations with logarithms, based on log difference being approximate to percentage change?](https://stats.stackexchange.com/questions/199256/how-to-interpret-regression-equations-with-logarithms-based-on-log-difference-b?rq=1)
@@ -23,6 +24,7 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 2. [StackExchange: Interpreting percentage units regression](https://stats.stackexchange.com/questions/16747/interpreting-percentage-units-regression)
 
 3. [First difference of log is approximately a percentage change](http://people.duke.edu/~rnau/411log.htm)
+
 ### Questions 
 
 1. Is R^2 = correlation coefficient between X and Y for multivariate X?
