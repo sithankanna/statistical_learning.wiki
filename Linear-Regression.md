@@ -14,8 +14,10 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 
 ### Coefficients & Transformations
 * `y = beta_0 + beta_1*x + e` : For every one unit increase in `x`, `y` increases by `beta_1` units. 
+* `ln(y) =  beta_0 + beta_1*x + e`: For every one unit increase in `x`, `y` increases by `beta_1`%. 
 
 
+*First difference of log is approximately a percentage change* (http://people.duke.edu/~rnau/411log.htm)
 ### Questions 
 
 1. Is R^2 = correlation coefficient between X and Y for multivariate X?
