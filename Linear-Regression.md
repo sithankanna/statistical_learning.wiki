@@ -22,7 +22,7 @@ The F statistic tests the null hypothesis that none of the predictors has any ef
 
 2. [StackExchange: Interpreting percentage units regression](https://stats.stackexchange.com/questions/16747/interpreting-percentage-units-regression)
 
-3. [First difference of log is approximately a percentage change] (http://people.duke.edu/~rnau/411log.htm)
+3. [First difference of log is approximately a percentage change](http://people.duke.edu/~rnau/411log.htm)
 ### Questions 
 
 1. Is R^2 = correlation coefficient between X and Y for multivariate X?
