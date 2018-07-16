@@ -25,4 +25,6 @@ To carry out this implementation on a data set with n data points, how many boot
 
 Completely removing the bootstrap resampling noise is usually not worth incurring the extreme computational cost. If B is large, but still less than n^n, random resampling gives a good Monte Carlo estimate of the idealized bootstrap estimate for all n^n data sets.
 
+* Bootstrap samples need to IID (or uncorrelated)
+* For time-series, use block bootstraps since the data points are correlated. 
  
