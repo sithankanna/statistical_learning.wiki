@@ -5,3 +5,12 @@
 2. Leave one out cross-validation allows training set ~ full data set while testing every point. However, since the training set is almost identical in all the folds, the error across the N-1 folds are highly correlated, therefore the CV-error has high variance. 
 
 3. SE for cross validation error can be used to estimate the confidence in the cross-validation error.
+
+Ways you can snoop:
+
+1. Doing the z-score (mean, variance) of the full data-set before doing training/testing split
+2. Starting  with the full data-set to do variable selection first, then using cross-validation to optmise model with the variables chosen from the combined training and testing error.
+
+Using the full data set to choose the best variables means that we do not pay as much price as we should for overfitting (since we are fitting to the test and training set simultaneously). This will lead us to underestimate test error for every model size, but the bias is worst for the most complex models. Therefore, we are likely to choose a model that is more complex than the optimal model.
+
+ 
