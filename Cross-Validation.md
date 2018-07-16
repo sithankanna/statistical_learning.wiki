@@ -13,4 +13,6 @@ Ways you can snoop:
 
 Using the full data set to choose the best variables means that we do not pay as much price as we should for overfitting (since we are fitting to the test and training set simultaneously). This will lead us to underestimate test error for every model size, but the bias is worst for the most complex models. Therefore, we are likely to choose a model that is more complex than the optimal model.
 
- 
+ ## Bootstrapping
+A way to approximate having a population. 
+For bootstrapping with replacement, a sample can appear multiple times. 
