@@ -39,3 +39,8 @@ https://robjhyndman.com/hyndsight/intervals/
 
 
 Source: http://www.stat.wisc.edu/courses/st572-larget/Spring2007/handouts03-1.pdf
+
+
+### Bootstrapping
+
+If you can't find closed form equation for confidence interval, use bootstrapping to estimate it. 
