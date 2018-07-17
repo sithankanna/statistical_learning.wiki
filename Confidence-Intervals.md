@@ -44,3 +44,10 @@ Source: http://www.stat.wisc.edu/courses/st572-larget/Spring2007/handouts03-1.pd
 ### Bootstrapping
 
 If you can't find closed form equation for confidence interval, use bootstrapping to estimate it. 
+
+### p-Values
+We can interpret the result of a statistical hypothesis test using a p-value. The p-value is the
+probability of observing the data, given the null hypothesis is true. A large probability means
+that the H0 or default assumption is likely. A small value, such as below 5% (0.05) suggests
+that it is not likely and that we can reject H0 in favor of H1, or that something is likely to be
+different (e.g. a significant result) (Source: Jason Brownlee)
