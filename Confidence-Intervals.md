@@ -25,3 +25,8 @@ What cannot be said about the confidence interval
 
 Confidence interval is a frequentist measure and does treats the true parameter as deterministic 
 
+
+### Difference Between Prediction and Confidence Intervals
+> I have seen someone compute a confidence interval for the mean, and use it as if it was a prediction interval for a future observation. The trouble is, confidence intervals for the mean are much narrower than prediction intervals, and so this gave him an exaggerated and false sense of the accuracy of his forecasts. Instead of the interval containing 95% of the probability space for the future observation, it contained only about 20%. - Rob Hyndman
+
+https://robjhyndman.com/hyndsight/intervals/
