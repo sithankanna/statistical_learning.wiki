@@ -30,3 +30,12 @@ Confidence interval is a frequentist measure and does treats the true parameter 
 > I have seen someone compute a confidence interval for the mean, and use it as if it was a prediction interval for a future observation. The trouble is, confidence intervals for the mean are much narrower than prediction intervals, and so this gave him an exaggerated and false sense of the accuracy of his forecasts. Instead of the interval containing 95% of the probability space for the future observation, it contained only about 20%. - Rob Hyndman
 
 https://robjhyndman.com/hyndsight/intervals/
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\text{SE}_{\hat{\mu}_x}(x)&space;=&space;\hat{\sigma}\sqrt{\frac{1}{n}&space;&plus;&space;\frac{x&space;-&space;\bar{x}}{(\sum_{i=1}^N&space;x_i&space;-&space;\bar{x})^2}}&space;\qquad&space;\text{SE}_{\hat{y}}(x)&space;=&space;\hat{\sigma}\sqrt{1&space;&plus;&space;\frac{1}{n}&space;&plus;&space;\frac{x&space;-&space;\bar{x}}{(\sum_{i=1}^N&space;x_i&space;-&space;\bar{x})^2}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\text{SE}_{\hat{\mu}_x}(x)&space;=&space;\hat{\sigma}\sqrt{\frac{1}{n}&space;&plus;&space;\frac{x&space;-&space;\bar{x}}{(\sum_{i=1}^N&space;x_i&space;-&space;\bar{x})^2}}&space;\qquad&space;\text{SE}_{\hat{y}}(x)&space;=&space;\hat{\sigma}\sqrt{1&space;&plus;&space;\frac{1}{n}&space;&plus;&space;\frac{x&space;-&space;\bar{x}}{(\sum_{i=1}^N&space;x_i&space;-&space;\bar{x})^2}}" title="\text{SE}_{\hat{\mu}_x}(x) = \hat{\sigma}\sqrt{\frac{1}{n} + \frac{x - \bar{x}}{(\sum_{i=1}^N x_i - \bar{x})^2}} \qquad \text{SE}_{\hat{y}}(x) = \hat{\sigma}\sqrt{1 + \frac{1}{n} + \frac{x - \bar{x}}{(\sum_{i=1}^N x_i - \bar{x})^2}}" /></a>
+
+\text{SE}_{\hat{\mu}_x}(x) = \hat{\sigma}\sqrt{\frac{1}{n} + \frac{x - \bar{x}}{(\sum_{i=1}^N x_i - \bar{x})^2}}
+\qquad 
+\text{SE}_{\hat{y}}(x) = \hat{\sigma}\sqrt{1 + \frac{1}{n} + \frac{x - \bar{x}}{(\sum_{i=1}^N x_i - \bar{x})^2}}
+
+
+Source: http://www.stat.wisc.edu/courses/st572-larget/Spring2007/handouts03-1.pdf
