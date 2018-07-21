@@ -28,3 +28,10 @@ In a linear regression with several variables, a variable has a positive regress
 ### Questions 
 
 1. Is R^2 = correlation coefficient between X and Y for multivariate X?
+
+
+## Ridge regression
+
+* Scaling the input doesn't change the linear regression (since the coefficients can rescale to compensate the scaling of of the input)
+* With ridge regression you have to be careful, since the coeffeicents are part of the ccost function. 
+* One way to compensate for this is to z-score the input. 
