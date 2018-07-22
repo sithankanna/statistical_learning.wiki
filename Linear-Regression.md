@@ -34,4 +34,12 @@ In a linear regression with several variables, a variable has a positive regress
 
 * Scaling the input doesn't change the linear regression (since the coefficients can rescale to compensate the scaling of of the input)
 * With ridge regression you have to be careful, since the coeffeicents are part of the ccost function. 
-* One way to compensate for this is to z-score the input. 
+* One way to compensate for this is to z-score the input.
+
+
+## Step Functions
+* You discretize X into several buckets and fit a linear regression for each  band.  
+
+## Splines 
+* Cubic Spline = Fit local regression with cubic function + enforce continuity of the 1st and 2nd order derivative. 
+* Linear spline = Fit local regression with cubic function + enforce continuity of the 0th derivative. 
