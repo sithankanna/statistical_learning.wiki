@@ -59,4 +59,5 @@ different (e.g. a significant result) (Source: Jason Brownlee)
 
 You have two options to calculate confidence intervals for classification problems:
 * Parametric: [Using the standard error of proportion](https://machinelearningmastery.com/confidence-intervals-for-machine-learning/)
+     * Another Khan Academy Classic: https://www.youtube.com/watch?v=Br067hrasc8
 * Empirical (Non-Parametric): [Using Bootstrap](https://machinelearningmastery.com/calculate-bootstrap-confidence-intervals-machine-learning-results-python/)
