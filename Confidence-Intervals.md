@@ -51,3 +51,12 @@ probability of observing the data, given the null hypothesis is true. A large pr
 that the H0 or default assumption is likely. A small value, such as below 5% (0.05) suggests
 that it is not likely and that we can reject H0 in favor of H1, or that something is likely to be
 different (e.g. a significant result) (Source: Jason Brownlee)
+
+
+
+
+## Confidence Intervals in Classification Problems:
+
+You have two options to calculate confidence intervals for classification problems:
+* Parametric: [Using the standard error of proportion](https://machinelearningmastery.com/confidence-intervals-for-machine-learning/)
+* Empirical (Non-Parametric): [Using Bootstrap](https://machinelearningmastery.com/calculate-bootstrap-confidence-intervals-machine-learning-results-python/)
