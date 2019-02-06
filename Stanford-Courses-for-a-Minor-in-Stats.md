@@ -1,0 +1,12 @@
+* * STATS 116: Introduction to Probability (http://statweb.stanford.edu/~serban/116/syl) (http://statweb.stanford.edu/~susan/courses/s116/)
+* * STATS 200: Introduction to Statistical Inference (http://stats200.stanford.edu/)
+* STATS 191: Introduction to Applied Statistics (https://web.stanford.edu/class/stats191/)
+* STATS 202: Data Mining and Analysis (http://web.stanford.edu/class/stats202/content/lectures.html)
+* * STATS 203: Introduction to Regression Models and Analysis of Variance (http://statweb.stanford.edu/~jtaylo/courses/stats203/)
+* STATS 216: Introduction to Statistical Learning (https://statweb.stanford.edu/~tibs/stats216.html)
+* STATS 205: Introduction to Nonparametric Statistics (http://christofseiler.github.io/stats205/)
+* STATS 206: Applied Multivariate Analysis (http://web.stanford.edu/class/stat206/)
+* STATS 207: Introduction to Time Series http://www.sci.csueastbay.edu/~esuess/classes_old/Statistics_207/Syllabus/syllabus1.pdf
+* * STATS 217: Introduction to Stochastic Processes (http://statweb.stanford.edu/~romano/stat217/)
+* STATS 270: A Course in Bayesian Statistics (http://statweb.stanford.edu/~sabatti/Stat370/)
+* STATS 305A: Intro to Statistical Modeling (http://statweb.stanford.edu/~owen/courses/305a/)
