@@ -28,3 +28,6 @@ Completely removing the bootstrap resampling noise is usually not worth incurrin
 * Bootstrap samples need to IID (or uncorrelated)
 * For time-series, use block bootstraps since the data points are correlated. 
  
+
+[To Read]
+https://sebastianraschka.com/blog/2018/model-evaluation-selection-part4.html
