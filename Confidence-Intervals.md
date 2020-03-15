@@ -168,3 +168,9 @@ method : string in ['normal']
      - `jeffreys` : Jeffreys Bayesian Interval
      - `binom_test` : experimental, inversion of binom_test
 ```
+
+### For mean 
+```
+# Confidence Interval for Sample Mean
+sm.stats.DescrStatsW(df["CWDistance"]).zconfint_mean()
+```
