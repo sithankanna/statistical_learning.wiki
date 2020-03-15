@@ -174,3 +174,7 @@ method : string in ['normal']
 # Confidence Interval for Sample Mean
 sm.stats.DescrStatsW(df["CWDistance"]).zconfint_mean()
 ```
+
+```
+pd.crosstab(dx.SMQ020x, dx.RIAGENDRx) == da.groupby(["SMQ020x", "RIAGENDRx"]).size().unstack()
+```
