@@ -137,3 +137,34 @@ These five features are generally the main drivers of standard errors, but other
 
 To make these points clear, the figure below simulates nine sampling distributions for a population mean based on combinations of sample size (n = 500, 1000, and 5000) and the size of the clusters (no clusters, clusters with 10 units sampled from each, and clusters with 50 units sampled from each) in a cluster sample design. The effects of these design decisions on the variability of the sampling distributions is clear: with larger sample sizes (going down the columns), the spread of the sampling distribution shrinks (lower standard errors!). With larger clusters, the spread of the sampling distribution increases (higher standard errors!).
 
+# Stats Models
+
+
+### Proportion Confidence Interval
+```
+n = Number of Observation
+p = Estimated Proportion of Something 
+
+import statsmodel.api as sm
+# Calculate Confidence Intervals using Stats Models
+sm.stats.proportion_confint(n * p, n)
+
+sm.stats.proportion_confint(count, nobs, alpha=0.05, method='normal')
+----------
+count : int or array_array_like
+    number of successes, can be pandas Series or DataFrame
+nobs : int
+    total number of trials
+alpha : float in (0, 1)
+    significance level, default 0.05
+method : string in ['normal']
+    method to use for confidence interval,
+    currently available methods :
+
+     - `normal` : asymptotic normal approximation
+     - `agresti_coull` : Agresti-Coull interval
+     - `beta` : Clopper-Pearson interval based on Beta distribution
+     - `wilson` : Wilson Score interval
+     - `jeffreys` : Jeffreys Bayesian Interval
+     - `binom_test` : experimental, inversion of binom_test
+```
